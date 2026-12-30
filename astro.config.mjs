@@ -142,6 +142,43 @@ export default defineConfig({
               ],
             },
             {
+              label: "Mahānidānasutta",
+              collapsed: true,
+              items: [
+                "dighanikaya/mahanidanasutta",
+                "dighanikaya/mahanidanasutta/1-paticcasamuppada", "dighanikaya/mahanidanasutta/2-attapannatti",
+                "dighanikaya/mahanidanasutta/3-naattapannatti", "dighanikaya/mahanidanasutta/4-attasamanupassana",
+                "dighanikaya/mahanidanasutta/5-sattavinnanatthiti", "dighanikaya/mahanidanasutta/6-atthavimokkha",
+              ],
+            },
+            {
+              label: "Mahāparinibbānasutta",
+              collapsed: true,
+              items: [
+                "dighanikaya/mahaparinibbanasutta",
+                "dighanikaya/mahaparinibbanasutta/1-vassakarabrahmana", "dighanikaya/mahaparinibbanasutta/2-rajaaparihaniyadhamma",
+                "dighanikaya/mahaparinibbanasutta/3-bhikkhuaparihaniyadhamma", "dighanikaya/mahaparinibbanasutta/4-sariputtasihanada",
+                "dighanikaya/mahaparinibbanasutta/5-dussilaadinava", "dighanikaya/mahaparinibbanasutta/6-silavantaanisamsa",
+                "dighanikaya/mahaparinibbanasutta/7-pataliputtanagaramapana", "dighanikaya/mahaparinibbanasutta/8-ariyasaccakatha",
+                "dighanikaya/mahaparinibbanasutta/9-anavattidhammasambodhiparayana", "dighanikaya/mahaparinibbanasutta/10-dhammadasadhammapariyaya",
+                "dighanikaya/mahaparinibbanasutta/11-ambapaliganika", "dighanikaya/mahaparinibbanasutta/12-veluvagamavassupagamana",
+                "dighanikaya/mahaparinibbanasutta/13-nimittobhasakatha", "dighanikaya/mahaparinibbanasutta/14-marayacanakatha",
+                "dighanikaya/mahaparinibbanasutta/15-ayusankharaossajjana", "dighanikaya/mahaparinibbanasutta/16-mahabhumicalahetu",
+                "dighanikaya/mahaparinibbanasutta/17-atthaparisa", "dighanikaya/mahaparinibbanasutta/18-atthaabhibhayatana",
+                "dighanikaya/mahaparinibbanasutta/19-atthavimokkha", "dighanikaya/mahaparinibbanasutta/20-anandayacanakatha",
+                "dighanikaya/mahaparinibbanasutta/21-nagapalokita", "dighanikaya/mahaparinibbanasutta/22-catumahapadesakatha",
+                "dighanikaya/mahaparinibbanasutta/23-kammaraputtacundavatthu", "dighanikaya/mahaparinibbanasutta/24-paniyaharana",
+                "dighanikaya/mahaparinibbanasutta/25-pukkusamallaputtavatthu", "dighanikaya/mahaparinibbanasutta/26-yamakasala",
+                "dighanikaya/mahaparinibbanasutta/27-upavanatthera", "dighanikaya/mahaparinibbanasutta/28-catusamvejaniyathana",
+                "dighanikaya/mahaparinibbanasutta/29-anandapucchakatha", "dighanikaya/mahaparinibbanasutta/30-thuparahapuggala",
+                "dighanikaya/mahaparinibbanasutta/31-anandaacchariyadhamma", "dighanikaya/mahaparinibbanasutta/32-mahasudassanasuttadesana",
+                "dighanikaya/mahaparinibbanasutta/33-mallanamvandana", "dighanikaya/mahaparinibbanasutta/34-subhaddaparibbajakavatthu",
+                "dighanikaya/mahaparinibbanasutta/35-tathagatapacchimavaca", "dighanikaya/mahaparinibbanasutta/36-parinibbutakatha",
+                "dighanikaya/mahaparinibbanasutta/37-buddhasarirapuja", "dighanikaya/mahaparinibbanasutta/38-mahakassapattheravatthu",
+                "dighanikaya/mahaparinibbanasutta/39-sariradhatuvibhajana", "dighanikaya/mahaparinibbanasutta/40-dhatuthupapuja",
+              ],
+            },
+            {
               label: "Saṅgītisutta",
               collapsed: true,
               items: [
@@ -220,7 +257,7 @@ export default defineConfig({
           items: [
             "anguttaranikaya",
             "anguttaranikaya/kesamuttisutta", "anguttaranikaya/titthayatanasutta", "anguttaranikaya/nibbedhikasutta",
-            "anguttaranikaya/rohitassasutta", "anguttaranikaya/cundasutta", "anguttaranikaya/donasutta",
+            "anguttaranikaya/rohitassasutta", "anguttaranikaya/cundasutta", "anguttaranikaya/donasutta", "anguttaranikaya/attakarisutta",
           ],
         },
         {

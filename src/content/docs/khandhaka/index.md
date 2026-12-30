@@ -7,7 +7,7 @@ description: "Start here for the translated Mahākhandhaka: sections 1 to 14, fr
 
 ### 1. [**Bodhikathā** (The Account of the Bodhi Tree)](/khandhaka/1-1/)
 
-Immediately after attaining full awakening at Uruvelā under the Bodhi tree, the Buddha (`Bhagavā`) spent a night contemplating `paṭiccasamuppādaṃ` (dependent origination) in three watches. He systematically understood that the phenomenal nature of experience - resulting in `dukkha` (suffering) - can be traced through a linked set of causes ultimately back to ignorance (`avijjā`). The cessation of ignorance then leads to the cessation of this chain of causes and thus the end of experienced `dukkha`. This profound realisation led him to utter inspired verses (`udāna`) affirming this understanding of the phenomenological framework has enabled him to dispel all doubts and deconstruct the framework, resulting in awakening.
+Immediately after attaining full awakening at Uruvelā under the Bodhi tree, the Buddha (`Bhagavā`) spent a night contemplating `paṭiccasamuppādaṃ` (contingent coarising) in three watches. He systematically understood that the phenomenal nature of experience - resulting in `dukkha` (suffering) - can be traced through a linked set of causes ultimately back to ignorance (`avijjā`). The cessation of ignorance then leads to the cessation of this chain of causes and thus the end of experienced `dukkha`. This profound realisation led him to utter inspired verses (`udāna`) affirming this understanding of the phenomenological framework has enabled him to dispel all doubts and deconstruct the framework, resulting in awakening.
 
 ### 2. [**Ajapālakathā** (The Account of the Goatherd's Banyan Tree)](/khandhaka/1-2/)
 

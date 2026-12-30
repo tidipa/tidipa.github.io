@@ -65,7 +65,7 @@ For more information, refer to my introductory essay: [**My Motivation for Trans
 
 ### 1. [**Bodhikathā** (The Account of the Bodhi Tree)](/khandhaka/1-1/)
 
-Immediately after attaining full awakening at Uruvelā under the Bodhi tree, the Buddha (`Bhagavā`) spent a night contemplating `paṭiccasamuppādaṃ` (dependent origination) in three watches. He systematically understood that the phenomenal nature of experience - resulting in `dukkha` (suffering) - can be traced through a linked set of causes ultimately back to ignorance (`avijjā`). The cessation of ignorance then leads to the cessation of this chain of causes and thus the end of experienced `dukkha`. This profound realisation led him to utter inspired verses (`udāna`) affirming this understanding of the phenomenological framework has enabled him to dispel all doubts and deconstruct the framework, resulting in awakening.
+Immediately after attaining full awakening at Uruvelā under the Bodhi tree, the Buddha (`Bhagavā`) spent a night contemplating `paṭiccasamuppādaṃ` (contingent coarising) in three watches. He systematically understood that the phenomenal nature of experience - resulting in `dukkha` (suffering) - can be traced through a linked set of causes ultimately back to ignorance (`avijjā`). The cessation of ignorance then leads to the cessation of this chain of causes and thus the end of experienced `dukkha`. This profound realisation led him to utter inspired verses (`udāna`) affirming this understanding of the phenomenological framework has enabled him to dispel all doubts and deconstruct the framework, resulting in awakening.
 
 ### 2. [**Ajapālakathā** (The Account of the Goatherd's Banyan Tree)](/khandhaka/1-2/)
 
@@ -127,7 +127,15 @@ The Bhagavā's success in attracting distinguished Magadhan young men and former
 
 ### [7D/1 **Mahāpadānasutta** (The Great Discourse on the Life Stories)](/dighanikaya/mahapadanasutta/)
 
-At Sāvatthī the bhikkhū fall to talking about former lives, and the Bhagavā recounts the six Buddhas before him and himself, then the life of Vipassī in full: the wonders of his birth and the thirty-two marks, the four sights and his going forth, his insight into dependent origination, Brahmā's request, his first disciples and the sending out of his bhikkhū; the gods of the Pure Abodes confirm the account. Translated in ten parts, cut at the edition's divisions.
+At Sāvatthī the bhikkhū fall to talking about former lives, and the Bhagavā recounts the six Buddhas before him and himself, then the life of Vipassī in full: the wonders of his birth and the thirty-two marks, the four sights and his going forth, his insight into contingent coarising, Brahmā's request, his first disciples and the sending out of his bhikkhū; the gods of the Pure Abodes confirm the account. Translated in ten parts, cut at the edition's divisions.
+
+### [7D/2 **Mahānidānasutta** (The Great Discourse on Causation)](/dighanikaya/mahanidanasutta/)
+
+At Kammāsadhamma among the Kurus, āyasmā Ānanda remarks that contingent coarising seems plain to him, and the Bhagavā expounds its nine-link cycle grounded in the mutual causality of consciousness and phenomenal objects alongside a social-conflict chain from craving to violence; he then analyses four ways of designating and not designating a self, refutes three ways of relating self to feeling, maps the seven stations of consciousness and two bases, and closes with the eight liberations. Translated in six parts, cut at the edition's own divisions.
+
+### [7D/3 **Mahāparinibbānasutta** (The Great Discourse on Final Quenching)](/dighanikaya/mahaparinibbanasutta/)
+
+From Vulture's Peak at Rājagaha to the twin sāla trees at Kusinārā, the Bhagavā makes his last journey through Pāṭaligāma, Vesālī, Veḷuvagāma and Pāvā, setting out the principles of non-decline, the mirror of Dhamma and the four great references, relinquishing his lifespan construction, ordaining Subhadda and leaving the Dhamma and Vinaya as teacher before his final quenching, cremation and the distribution of the relics. Translated in forty parts, cut at the edition's own divisions.
 
 ### [8D/10 **Saṅgītisutta** (The Discourse on Communal Recitation)](/dighanikaya/sangitisutta/)
 
@@ -149,7 +157,7 @@ The brahmin Jāṇussoṇi hears from the renunciant Pilotika why he is confiden
 
 ### [9M/4.8 **Mahātaṇhāsaṅkhayasutta** (The Greater Discourse on the Destruction of Craving)](/majjhimanikaya/mahatanhasankhayasutta/)
 
-The bhikkhu Sāti, the fisherman's son, holds that it is one and the same consciousness that runs on through the round of births. The Bhagavā corrects him: consciousness arises dependent on conditions and is named after them, as a fire is named after its fuel. He takes the bhikkhū through the four nutriments, the chain of dependent origination in its origin and its cessation, the conception and growth of a being, the gradual training to the end of the defilements, and the liberation that is the destruction of craving.
+The bhikkhu Sāti, the fisherman's son, holds that it is one and the same consciousness that runs on through the round of births. The Bhagavā corrects him: consciousness arises dependent on conditions and is named after them, as a fire is named after its fuel. He takes the bhikkhū through the four nutriments, the chain of contingent coarising in its origin and its cessation, the conception and growth of a being, the gradual training to the end of the defilements, and the liberation that is the destruction of craving.
 
 ### [11M/3.1 **Cūḷasuññatasutta** (The Shorter Discourse on Emptiness)](/majjhimanikaya/culasunnatasutta/)
 

@@ -44,4 +44,8 @@ At Pāvā, Cunda the smith's son tells the Bhagavā that he approves of the puri
 
 On the road between Ukkaṭṭhā and Setabyā the brahmin Doṇa sees wheel marks in the Bhagavā's footprints, follows them to where he sits at the foot of a tree, and asks whether he could be a god, a `gandhabba`, a `yakkha` or a human being. The Bhagavā denies each: the defilements through which he might have become any of these are destroyed, and like a lotus risen above the water he dwells unsullied by the world; he is to be remembered as a Buddha.
 
+### [16A6/1.4.8 **Attakārīsutta** (The Discourse on Self-making)](/anguttaranikaya/attakarisutta/)
+
+A brahmin tells the Bhagavā that he holds the view that there is no self-making and no other-making. The Bhagavā asks how anyone who himself goes forward and goes back could say so, then has him agree that there are components of initiative, persistence, perseverance, steadfastness, endurance and endeavour, and that beings who show them are known: this is the self-making and other-making of beings. The brahmin goes for refuge.
+
 ## References

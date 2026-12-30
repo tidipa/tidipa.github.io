@@ -22,3 +22,8 @@ pnpm-debug.log*
 # Obsidian
 .obsidian
 private/
+.claude
+tools
+CLAUDE.md
+INTRO.md
+README-HANDOFF.md
