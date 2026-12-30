@@ -341,6 +341,15 @@ export default defineConfig({
               items: ["samyuttanikaya/dhatusamyutta/sanidanasutta"],
             },
             {
+              label: "Anamataggasaṃyutta",
+              collapsed: true,
+              items: [
+                "samyuttanikaya/anamataggasamyutta",
+                "samyuttanikaya/anamataggasamyutta/1-pathamavagga",
+                "samyuttanikaya/anamataggasamyutta/2-dutiyavagga",
+              ],
+            },
+            {
               label: "Khandhasaṃyutta",
               collapsed: true,
               items: [
