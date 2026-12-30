@@ -123,6 +123,26 @@ Sāriputta and Moggallāna, disciples of the renunciant Sañcaya, had agreed to 
 
 The Bhagavā's success in attracting distinguished Magadhan young men and former followers of Sañcaya (like Sāriputta and Moggallāna) to the optimal life sparked public criticism, with people accusing him of making individuals childless, women widows, and breaking up families, even taunting his bhikkhū with a verse. The Bhagavā predicted this outcry would only last seven days and instructed his bhikkhū to respond with a counter-verse emphasising that Tathāgatas lead by the true Dhamma, which should not cause envy in those who understand. When the bhikkhū used this response, public opinion shifted to acknowledge that the Sakyaputtiya wanderers led by Dhamma, and the complaints ceased within the predicted timeframe.
 
+### [3V/10 **Kosambakakkhandhaka** (The Kosambaka Chapter)](/khandhaka/kosambakakkhandhaka/)
+
+The tenth and final chapter of the Mahāvagga narrates the famous dispute at Kosambī and codifies how a fractured Saṃgha heals: when a suspension over an alleged offence splits the Kosambī bhikkhū and they reject even the Buddha's story of Prince Dīghāvu, he withdraws through Bālakaloṇaka, the milk-and-water harmony of Anuruddha, Nandiya, and Kimila at Pācīnavaṃsadāya, and solitude at Pālileyyaka. A peaceful boycott by Kosambī's laity brings the factions to Sāvatthī, where the Buddha lays down the eighteen grounds of Dhamma, impartial lay giving, rehabilitation (`osāraṇa`), full-attendance reconciliation (`saṃghasāmaggī`), and Upāli's closing legal standards. Translated in nine parts, cut at the edition's own divisions.
+
+### [4V/7 **Saṃghabhedakakkhandhaka** (Chapter on Schism in the Saṃgha)](/khandhaka/samghabhedakakkhandhaka/)
+
+The seventh chapter of the Cūḷavagga traces the full arc of monastic schism from narrative origin to formal Vinaya law: beginning with the going forth of six Sakyan princes and Upāli the barber at Anupiyā, it follows Devadatta's pursuit of Prince Ajātasattu's patronage, the Saṃgha's formal act of proclamation (`pakāsanīyakamma`), his failed assassination plots (hired killers, the Vulture Peak boulder, and the elephant Nāḷāgiri), his strategic demand for five mandatory austerities, and his brief schism with five hundred newly ordained bhikkhū at Gayāsīsa—closing with Upāli's legal codification of dissension, schism, harmony, and intention. Translated in eleven parts, cut at the edition's own divisions.
+
+### [4V/10 **Bhikkhunikkhandhaka** (The Bhikkhunī Chapter)](/khandhaka/bhikkhunikkhandhaka/)
+
+The tenth chapter of the Cūḷavagga records the founding and institutional law of the Bhikkhunī-Saṃgha: beginning with Mahāpajāpatī Gotamī's march to Vesālī, Ānanda's appeal to women's equal capacity for awakening, and the contested eight weighty principles (`aṭṭha garudhammā`), it moves through Gotamī's eightfold empirical criterion of true Dhamma, the transfer of Pātimokkha recitation and formal acts to bhikkhunī, mutual harassment penalties, fortnightly exhortation, estate boundaries, menstrual hygiene, the twenty-four obstructive questions and dual-Saṃgha ordination, ordination by messenger (Aḍḍhakāsī), and safety and childcare provisions. Translated in five parts, cut at the edition's own divisions.
+
+### [4V/11 **Pañcasatikakkhandhaka** (The Chapter of the Five Hundred)](/khandhaka/pancasatikakkhandhaka/)
+
+The eleventh chapter of the Cūḷavagga preserves the canonical account of the First Council (`pañcasatikā vinayasaṅgīti`) convened at Rājagaha immediately after the Buddha's final extinguishment: prompted by Subhadda's boast of freedom from rules, Mahākassapa assembles five hundred bhikkhū; Ānanda attains arahantship overnight, Upāli recites both Vibhaṅgas of the Vinaya, and Ānanda recites all five Nikāyas. The council freezes the training rules without abolishing the minor precepts, presses five charges against Ānanda, records Purāṇa's polite independence, and closes with Ānanda explaining seven-stage monastic robe recycling to King Udena and imposing the `brahmadaṇḍa` on Channa. Translated in three parts, cut at the edition's own divisions.
+
+### [4V/12 **Sattasatikakkhandhaka** (The Chapter of the Seven Hundred)](/khandhaka/sattasatikakkhandhaka/)
+
+The twelfth and final chapter of the Cūḷavagga preserves the canonical account of the Second Council (`sattasatikā vinayasaṅgīti`) held at Vesālī a century after the Buddha's final extinguishment: when the Vajjian bhikkhū of Vesālī proclaim ten relaxed practices and solicit coins from lay followers, āyasmā Yasa Kākaṇḍakaputta rallies western elders and the Vinaya authority Revata. After the Vajjians fail to lobby Revata through his attendant Uttara, an eight-elder committee—four eastern and four western—convenes at Vālikārāma under Sabbakāmī, rejects all ten points by voting-ticket, and ratifies the ruling before seven hundred bhikkhū. Translated in two parts, cut at the edition's own divisions.
+
 ## Dīgha Nikāya
 
 ### [6D/1 **Brahmajālasutta** (The Discourse on the All-Embracing Net of Views)](/dighanikaya/brahmajalasutta/)
