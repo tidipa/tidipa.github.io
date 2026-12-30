@@ -130,6 +130,40 @@ export default defineConfig({
           items: [
             "dighanikaya",
             {
+              label: "Brahmajālasutta",
+              collapsed: true,
+              items: [
+                "dighanikaya/brahmajalasutta",
+                "dighanikaya/brahmajalasutta/1-paribbajakakatha", "dighanikaya/brahmajalasutta/2-culasila",
+                "dighanikaya/brahmajalasutta/3-majjhimasila", "dighanikaya/brahmajalasutta/4-mahasila",
+                "dighanikaya/brahmajalasutta/5-sassatavada", "dighanikaya/brahmajalasutta/6-ekaccasassatavada",
+                "dighanikaya/brahmajalasutta/7-antanantavada", "dighanikaya/brahmajalasutta/8-amaravikkhepavada",
+                "dighanikaya/brahmajalasutta/9-adhiccasamuppannavada", "dighanikaya/brahmajalasutta/10-sannivada",
+                "dighanikaya/brahmajalasutta/11-asannivada", "dighanikaya/brahmajalasutta/12-nevasanninasannivada",
+                "dighanikaya/brahmajalasutta/13-ucchedavada", "dighanikaya/brahmajalasutta/14-ditthadhammanibbanavada",
+                "dighanikaya/brahmajalasutta/15-paritassitavipphanditavara", "dighanikaya/brahmajalasutta/16-phassapaccayavara",
+                "dighanikaya/brahmajalasutta/17-netamthanamvijjativara", "dighanikaya/brahmajalasutta/18-ditthigatikadhitthanavattakatha",
+                "dighanikaya/brahmajalasutta/19-vivattakathadi",
+              ],
+            },
+            {
+              label: "Sāmaññaphalasutta",
+              collapsed: true,
+              items: [
+                "dighanikaya/samannaphalasutta",
+                "dighanikaya/samannaphalasutta/1-rajamaccakatha", "dighanikaya/samannaphalasutta/2-komarabhaccajivakakatha",
+                "dighanikaya/samannaphalasutta/3-samannaphalapuccha", "dighanikaya/samannaphalasutta/4-puranakassapavada",
+                "dighanikaya/samannaphalasutta/5-makkhaligosalavada", "dighanikaya/samannaphalasutta/6-ajitakesakambalavada",
+                "dighanikaya/samannaphalasutta/7-pakudhakaccayanavada", "dighanikaya/samannaphalasutta/8-niganthanataputtavada",
+                "dighanikaya/samannaphalasutta/9-sancayabelatthaputtavada", "dighanikaya/samannaphalasutta/10-pathamasanditthikasamannaphala",
+                "dighanikaya/samannaphalasutta/11-dutiyasanditthikasamannaphala", "dighanikaya/samannaphalasutta/12-culasila",
+                "dighanikaya/samannaphalasutta/13-majjhimasila", "dighanikaya/samannaphalasutta/14-mahasila",
+                "dighanikaya/samannaphalasutta/15-nivaranappahana", "dighanikaya/samannaphalasutta/16-catujjhana",
+                "dighanikaya/samannaphalasutta/17-atthanana", "dighanikaya/samannaphalasutta/18-ajatasattuupasakattapativedana",
+              ],
+            },
+            "dighanikaya/lohiccasutta",
+            {
               label: "Mahāpadānasutta",
               collapsed: true,
               items: [
@@ -179,6 +213,17 @@ export default defineConfig({
               ],
             },
             {
+              label: "Sakkapañhasutta",
+              collapsed: true,
+              items: [
+                "dighanikaya/sakkapanhasutta",
+                "dighanikaya/sakkapanhasutta/1-pancasikhagitagatha", "dighanikaya/sakkapanhasutta/2-sakkupasankama",
+                "dighanikaya/sakkapanhasutta/3-gopakavatthu", "dighanikaya/sakkapanhasutta/4-vedanakammatthana",
+                "dighanikaya/sakkapanhasutta/5-patimokkhasamvara", "dighanikaya/sakkapanhasutta/6-indriyasamvara",
+                "dighanikaya/sakkapanhasutta/7-somanassapatilabhakatha",
+              ],
+            },
+            {
               label: "Saṅgītisutta",
               collapsed: true,
               items: [
@@ -187,6 +232,18 @@ export default defineConfig({
                 "dighanikaya/sangitisutta/3-ekaka-duka", "dighanikaya/sangitisutta/4-tika", "dighanikaya/sangitisutta/5-catukka",
                 "dighanikaya/sangitisutta/6-pancaka", "dighanikaya/sangitisutta/7-chakka", "dighanikaya/sangitisutta/8-sattaka",
                 "dighanikaya/sangitisutta/9-atthaka", "dighanikaya/sangitisutta/10-navaka", "dighanikaya/sangitisutta/11-dasaka",
+              ],
+            },
+            {
+              label: "Dasuttarasutta",
+              collapsed: true,
+              items: [
+                "dighanikaya/dasuttarasutta",
+                "dighanikaya/dasuttarasutta/1-ekodhammo", "dighanikaya/dasuttarasutta/2-dvedhamma",
+                "dighanikaya/dasuttarasutta/3-tayodhamma", "dighanikaya/dasuttarasutta/4-cattarodhamma",
+                "dighanikaya/dasuttarasutta/5-pancadhamma", "dighanikaya/dasuttarasutta/6-chadhamma",
+                "dighanikaya/dasuttarasutta/7-sattadhamma", "dighanikaya/dasuttarasutta/8-atthadhamma",
+                "dighanikaya/dasuttarasutta/9-navadhamma", "dighanikaya/dasuttarasutta/10-dasadhamma",
               ],
             },
           ],

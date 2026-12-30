@@ -125,6 +125,18 @@ The Bhagavā's success in attracting distinguished Magadhan young men and former
 
 ## Dīgha Nikāya
 
+### [6D/1 **Brahmajālasutta** (The Discourse on the All-Embracing Net of Views)](/dighanikaya/brahmajalasutta/)
+
+Between Rājagaha and Nālandā, the wanderer Suppiya disparages the Buddha, Dhamma, and Saṅgha while his pupil Brahmadatta praises them; at the royal rest-house in Ambalaṭṭhikā the Bhagavā advises the bhikkhū to respond to praise and blame with calm factual clarity, sets out the minor, middle, and major sections on virtue as merely elementary grounds of praise, and then maps all sixty-two speculative views—eighteen concerning the past and forty-four concerning the future—tracing every one of them to feeling conditioned by sensory contact, and declaring the Tathāgata liberated by seeing the arising, passing away, gratification, danger, and escape of the six bases of contact. Translated in nineteen parts, cut at the edition's own divisions.
+
+### [6D/2 **Sāmaññaphalasutta** (The Discourse on the Fruits of the Renunciant Life)](/dighanikaya/samannaphalasutta/)
+
+On a full-moon night in Rājagaha, King Ajātasattu visits the Bhagavā in Jīvaka's mango grove and asks whether the renunciant life yields a visible fruit right here in this life, as worldly crafts do. After Ajātasattu recounts the evasive answers of six prominent rival teachers, the Bhagavā sets out a graded ladder of visible fruits—from immediate social respect for a former slave or farmer, through virtue, sense restraint, abandoning the five hindrances, the four `jhāna` (mental dispositions), and eight knowledges culminating in the destruction of the defilements—after which Ajātasattu confesses his patricide and goes for refuge. Translated in eighteen parts, cut at the edition's own divisions.
+
+### [6D/12 **Lohiccasutta** (The Discourse to Lohicca)](/dighanikaya/lohiccasutta/)
+
+At Sālavatikā, the brahmin Lohicca holds the view that anyone who attains a skilful state should not teach others, asking what one person can do for another. After Lohicca's barber Rosika invites the Bhagavā for a meal and reports the view, the Bhagavā compares withholding the Dhamma to hoarding the revenue of Sālavatikā or Kāsi and Kosala, showing it obstructs others' welfare and rests on a hostile mind. He then distinguishes three teachers who deserve factual, blameless reproach from the blameless teacher—the Tathāgata—under whom disciples attain virtue, the four `jhāna` (mental dispositions), insight, and liberation; Lohicca goes for refuge.
+
 ### [7D/1 **Mahāpadānasutta** (The Great Discourse on the Life Stories)](/dighanikaya/mahapadanasutta/)
 
 At Sāvatthī the bhikkhū fall to talking about former lives, and the Bhagavā recounts the six Buddhas before him and himself, then the life of Vipassī in full: the wonders of his birth and the thirty-two marks, the four sights and his going forth, his insight into contingent coarising, Brahmā's request, his first disciples and the sending out of his bhikkhū; the gods of the Pure Abodes confirm the account. Translated in ten parts, cut at the edition's divisions.
@@ -137,9 +149,17 @@ At Kammāsadhamma among the Kurus, āyasmā Ānanda remarks that contingent coar
 
 From Vulture's Peak at Rājagaha to the twin sāla trees at Kusinārā, the Bhagavā makes his last journey through Pāṭaligāma, Vesālī, Veḷuvagāma and Pāvā, setting out the principles of non-decline, the mirror of Dhamma and the four great references, relinquishing his lifespan construction, ordaining Subhadda and leaving the Dhamma and Vinaya as teacher before his final quenching, cremation and the distribution of the relics. Translated in forty parts, cut at the edition's own divisions.
 
+### [7D/8 **Sakkapañhasutta** (The Discourse on Sakka's Questions)](/dighanikaya/sakkapanhasutta/)
+
+At Indasāla Cave on Mount Vediyaka east of Rājagaha, Sakka devānaminda sends the musician Pañcasikha ahead with a love song blending the Triple Gem and longing for Bhaddā Sūriyavacchasā, recounts the Sakyan woman Gopikā's rebirth as Gopaka, and asks why beings wishing for peace live in hostility; the Bhagavā traces conflict back to conceptual proliferation, sets out an empirical skilful/unskilful test across feelings, Pātimokkha restraint, and sense restraint, explains why rival doctrines diverge, and guides Sakka to stream-entry. Translated in seven parts, cut at the edition's own divisions.
+
 ### [8D/10 **Saṅgītisutta** (The Discourse on Communal Recitation)](/dighanikaya/sangitisutta/)
 
 At Pāvā the Mallas have built a new assembly hall, Ubbhataka, and the Bhagavā is the first to use it. After teaching late into the night he lies down and asks āyasmā Sāriputta to speak to the bhikkhū. Sāriputta tells of the quarrels among the Jains after the death of Nigaṇṭha Nāṭaputta and proposes that the bhikkhū recite the Dhamma together and not quarrel, so that the optimal life may last long; he then recites it arranged by number, from one to ten, and the Bhagavā approves. Translated in eleven parts, cut at the edition's own divisions.
+
+### [8D/11 **Dasuttarasutta** (The Discourse Expanding by Tens)](/dighanikaya/dasuttarasutta/)
+
+At Campā on the bank of the Gaggarā lotus pond, āyasmā Sāriputta announces the Dasuttara in verse and sets out 550 items of Dhamma across a fixed ten-by-ten matrix from Ones to Tens, answering the exact same ten practical questions at every level—what is of great help, to be developed, fully understood, abandoned, conducive to decline, conducive to distinction, hard to penetrate, to be aroused, experientially understood, and realised. Translated in ten parts, cut at the edition's own divisions.
 
 ## Majjhima Nikāya
 
